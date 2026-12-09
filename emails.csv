@@ -1,0 +1,11 @@
+email_id,from,subject,body,expected_priority,expected_category,expected_sentiment
+1,ops@merchantco.example,Invoice paid twice?,"Hi team, I think our ACH invoice for August may have been debited twice. Can someone check and reverse one of the payments? Our books close tomorrow.",urgent,payment_issue,frustrated
+2,buyer@shopco.example,Net payment terms,"Hello, I was wondering what net payment terms you offer for new accounts. No rush on this.",low,general,neutral
+3,admin@retailplus.example,Can't log in,"I've been locked out of my account since yesterday afternoon. I've tried resetting my password twice and nothing works. We have orders waiting.",urgent,account_access,frustrated
+4,newuser@biz.example,API setup help,"Hey! Just getting started and loving the product so far. Could someone point me to docs on configuring API credentials for checkout?",standard,onboarding,positive
+5,finance@wholesaleco.example,Question about March invoice,"Our March invoice shows a line item we don't recognize. Could you send a breakdown? Not urgent, just want to reconcile before quarter end.",standard,billing,neutral
+6,owner@shopsmall.example,Card declined at checkout,"Three of our buyers got card declined errors in the last hour. Nothing changed on our end. Is there an outage?",urgent,payment_issue,frustrated
+7,hello@designco.example,Great experience,"Just wanted to say the onboarding flow was really smooth. Nice work.",low,general,positive
+8,ap@distribco.example,Updating billing contact,"We need to change the billing contact email on our account. What's the process?",standard,billing,neutral
+9,ops@freightline.example,Possible fraudulent charge,"We're seeing a charge on our account that nobody here authorized. Please freeze it while we investigate.",urgent,payment_issue,frustrated
+10,team@startupco.example,Integration timeline,"Planning our Q2 roadmap. Roughly how long does a typical integration take from signup to first transaction?",standard,onboarding,neutral

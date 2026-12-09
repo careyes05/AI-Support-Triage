@@ -1,0 +1,21 @@
+# Environment variables -- never commit real keys
+.env
+*.env
+
+# Generated ticket logs
+tickets.csv
+python/tickets.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
